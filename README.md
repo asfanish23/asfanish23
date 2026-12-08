@@ -1,37 +1,19 @@
-## 👋 About Me
+## 👋 Hey, I'm Asfa!
 
-Hello World! I'm Asfa, a Computer Science student specializing in Netcentric Computing at Universiti Teknologi MARA (UiTM).
+Computer Science student at UiTM, specializing in Netcentric Computing.
 
-I'm passionate about building software solutions, developing web and mobile applications, and exploring technologies that solve real-world problems.
+Interested in software development, technology, and exploring how things work behind the scenes.
 
-- 🎓 Computer Science (Hons.) – Netcentric Computing
-- 💻 Interested in Backend Development, Software Engineering, and Business Analysis.
-- 🚀 Experienced in developing web and mobile applications.
-- 🌐 Exploring Linux Server Administration, Networking, and Cloud Technologies.
-- 🔍 Enjoy learning new technologies and solving technical problems.
+- 💻 Interested in Backend & Software Development
+- 🌐 Exploring Cloud, Networking & Linux
+- 📚 Always curious to learn something new.
 
-## 🛠️ Technical Skills
+## 🛠️ Tech Stack
 
-**Programming Languages**
-- PHP
-- JavaScript
-- Dart
-- Python
-- Java
-- C++
+**Languages:** PHP · JavaScript · Dart · Python · Java · C++
 
-**Frameworks & Technologies**
-- Laravel
-- Flutter
-- Node.js
-- Express.js
+**Frameworks:** Laravel · Flutter · Node.js · Express.js
 
-**Databases**
-- MySQL
-- Firebase Firestore
+**Databases:** MySQL · Firebase
 
-**Tools & Platforms**
-- Git & GitHub
-- Postman
-- Ubuntu Server
-- Nginx
+**Tools:** Git · GitHub · Postman · Ubuntu · Nginx
