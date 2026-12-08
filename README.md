@@ -1,4 +1,4 @@
-👋 About Me
+## 👋 About Me
 
 Hi! I'm Asfa Danish, a Computer Science student specializing in Netcentric Computing at Universiti Teknologi MARA (UiTM).
 
@@ -10,3 +10,28 @@ I'm passionate about building software solutions, developing web and mobile appl
 - 🌐 Exploring Linux Server Administration, Networking, and Cloud Technologies.
 - 🔍 Enjoy learning new technologies and solving technical problems.
 
+## 🛠️ Technical Skills
+
+**Programming Languages**
+- PHP
+- JavaScript
+- Dart
+- Python
+- Java
+- C++
+
+**Frameworks & Technologies**
+- Laravel
+- Flutter
+- Node.js
+- Express.js
+
+**Databases**
+- MySQL
+- Firebase Firestore
+
+**Tools & Platforms**
+- Git & GitHub
+- Postman
+- Ubuntu Server
+- Nginx
