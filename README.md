@@ -1,6 +1,6 @@
 ## 👋 About Me
 
-Hi! I'm Asfa Danish, a Computer Science student specializing in Netcentric Computing at Universiti Teknologi MARA (UiTM).
+Hello World! I'm Asfa, a Computer Science student specializing in Netcentric Computing at Universiti Teknologi MARA (UiTM).
 
 I'm passionate about building software solutions, developing web and mobile applications, and exploring technologies that solve real-world problems.
 
